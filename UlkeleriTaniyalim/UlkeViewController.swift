@@ -1,36 +1,30 @@
-//
-//  UlkeViewController.swift
-//  UlkeleriTaniyalim
-//
-//  Created by Halil Özel on 23.09.2018.
-//  Copyright © 2018 Halil Özel. All rights reserved.
-//
-
 import UIKit
 
 class UlkeViewController: UIViewController {
-
-    
     @IBOutlet weak var imageViewUlke: UIImageView!
     @IBOutlet weak var labelUlkeAdi: UILabel!
     @IBOutlet weak var textViewUlkeDetay: UITextView!
-    var ulkeler:Ulkeler?
-    
+
+    var country: Country?
+
     override func viewDidLoad() {
         super.viewDidLoad()
-        
-        labelUlkeAdi.text = ulkeler?.name!
-        textViewUlkeDetay.text = ulkeler?.desc!
-        imageViewUlke.image = UIImage(named: (ulkeler?.image)!)
+        guard let country else { return }
+        imageViewUlke.image = UIImage(named: country.image)
+        labelUlkeAdi.text = country.name
+        textViewUlkeDetay.font = .preferredFont(forTextStyle: .body)
+        textViewUlkeDetay.adjustsFontForContentSizeCategory = true
+        textViewUlkeDetay.text = """
+        \(country.description)
 
-        // Do any additional setup after loading the view.
+        Capital: \(country.capital)
+        Language: \(country.language)
+        Currency: \(country.currency)
+        Calling code: \(country.callingCode)
+        """
     }
-    
 
     @IBAction func buttonBack(_ sender: Any) {
-        dismiss(animated: true, completion: nil)
-        
+        dismiss(animated: true)
     }
-    
-
 }
