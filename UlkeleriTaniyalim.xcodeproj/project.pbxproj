@@ -9,11 +9,11 @@
 /* Begin PBXBuildFile section */
 		9F4F12882156E60D00DE32E1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4F12872156E60D00DE32E1 /* AppDelegate.swift */; };
 		9F4F128A2156E60D00DE32E1 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4F12892156E60D00DE32E1 /* ViewController.swift */; };
+		9E07F2A96CCFAA51CACF866F /* Country.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7300699DCEE72FE672BB86C2 /* Country.swift */; };
 		9F4F128D2156E60D00DE32E1 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9F4F128B2156E60D00DE32E1 /* Main.storyboard */; };
 		9F4F128F2156E60E00DE32E1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9F4F128E2156E60E00DE32E1 /* Assets.xcassets */; };
 		9F4F12922156E60E00DE32E1 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9F4F12902156E60E00DE32E1 /* LaunchScreen.storyboard */; };
 		9F4F129A2156E85500DE32E1 /* UlkelerCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4F12992156E85500DE32E1 /* UlkelerCollectionViewCell.swift */; };
-		9F4F129C2156E8B400DE32E1 /* Ulkeler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4F129B2156E8B400DE32E1 /* Ulkeler.swift */; };
 		9F4F129E2156EAFC00DE32E1 /* UlkeList.plist in Resources */ = {isa = PBXBuildFile; fileRef = 9F4F129D2156EAFC00DE32E1 /* UlkeList.plist */; };
 		9FF4A31C215788EA00D8F416 /* UlkeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FF4A31B215788EA00D8F416 /* UlkeViewController.swift */; };
 /* End PBXBuildFile section */
@@ -22,12 +22,12 @@
 		9F4F12842156E60D00DE32E1 /* UlkeleriTaniyalim.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UlkeleriTaniyalim.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9F4F12872156E60D00DE32E1 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		9F4F12892156E60D00DE32E1 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		7300699DCEE72FE672BB86C2 /* Country.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Country.swift; sourceTree = "<group>"; };
 		9F4F128C2156E60D00DE32E1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		9F4F128E2156E60E00DE32E1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9F4F12912156E60E00DE32E1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		9F4F12932156E60E00DE32E1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		9F4F12992156E85500DE32E1 /* UlkelerCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UlkelerCollectionViewCell.swift; sourceTree = "<group>"; };
-		9F4F129B2156E8B400DE32E1 /* Ulkeler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ulkeler.swift; sourceTree = "<group>"; };
 		9F4F129D2156EAFC00DE32E1 /* UlkeList.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = UlkeList.plist; sourceTree = "<group>"; };
 		9FF4A31B215788EA00D8F416 /* UlkeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UlkeViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -64,12 +64,12 @@
 			children = (
 				9F4F12872156E60D00DE32E1 /* AppDelegate.swift */,
 				9F4F12892156E60D00DE32E1 /* ViewController.swift */,
+				7300699DCEE72FE672BB86C2 /* Country.swift */,
 				9F4F12992156E85500DE32E1 /* UlkelerCollectionViewCell.swift */,
 				9F4F128B2156E60D00DE32E1 /* Main.storyboard */,
 				9F4F128E2156E60E00DE32E1 /* Assets.xcassets */,
 				9F4F12902156E60E00DE32E1 /* LaunchScreen.storyboard */,
 				9F4F12932156E60E00DE32E1 /* Info.plist */,
-				9F4F129B2156E8B400DE32E1 /* Ulkeler.swift */,
 				9F4F129D2156EAFC00DE32E1 /* UlkeList.plist */,
 				9FF4A31B215788EA00D8F416 /* UlkeViewController.swift */,
 			);
@@ -103,7 +103,7 @@
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1000;
-				LastUpgradeCheck = 1000;
+				LastUpgradeCheck = 2700;
 				ORGANIZATIONNAME = "Halil Özel";
 				TargetAttributes = {
 					9F4F12832156E60D00DE32E1 = {
@@ -148,9 +148,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9F4F129C2156E8B400DE32E1 /* Ulkeler.swift in Sources */,
 				9F4F129A2156E85500DE32E1 /* UlkelerCollectionViewCell.swift in Sources */,
 				9F4F128A2156E60D00DE32E1 /* ViewController.swift in Sources */,
+				9E07F2A96CCFAA51CACF866F /* Country.swift in Sources */,
 				9FF4A31C215788EA00D8F416 /* UlkeViewController.swift in Sources */,
 				9F4F12882156E60D00DE32E1 /* AppDelegate.swift in Sources */,
 			);
@@ -229,7 +229,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -284,7 +284,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -307,7 +307,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.UlkeleriTaniyalim;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.2;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -325,7 +325,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.UlkeleriTaniyalim;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.2;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;

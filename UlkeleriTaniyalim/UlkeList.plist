@@ -3,52 +3,116 @@
 <plist version="1.0">
 <array>
 	<dict>
-		<key>Name</key>
-		<string>Almanya</string>
-		<key>Image</key>
+		<key>name</key>
+		<string>Germany</string>
+		<key>image</key>
 		<string>almanya</string>
-		<key>Desc</key>
-		<string>Almanya</string>
+		<key>capital</key>
+		<string>Berlin</string>
+		<key>currency</key>
+		<string>euro</string>
+		<key>callingCode</key>
+		<string>+49</string>
+		<key>language</key>
+		<string>German</string>
+		<key>description</key>
+		<string>Has the largest population in the European Union and borders nine countries.</string>
 	</dict>
-    
-    <dict>
-        <key>Name</key>
-        <string>Amerika</string>
-        <key>Image</key>
-        <string>abd</string>
-        <key>Desc</key>
-        <string>Amerika</string>
-    </dict>
-    
-    
-    <dict>
-        <key>Name</key>
-        <string>Azerbaycan</string>
-        <key>Image</key>
-        <string>azerbaycan</string>
-        <key>Desc</key>
-        <string>Azerbaycan</string>
-    </dict>
-    
-    <dict>
-        <key>Name</key>
-        <string>Afganistan</string>
-        <key>Image</key>
-        <string>afganistan</string>
-        <key>Desc</key>
-        <string>Afganistan</string>
-    </dict>
-    
-    
-    <dict>
-        <key>Name</key>
-        <string>Avusturya</string>
-        <key>Image</key>
-        <string>avusturya</string>
-        <key>Desc</key>
-        <string>Avusturya</string>
-    </dict>
-    
-    
+	<dict>
+		<key>name</key>
+		<string>United States</string>
+		<key>image</key>
+		<string>abd</string>
+		<key>capital</key>
+		<string>Washington, D.C.</string>
+		<key>currency</key>
+		<string>US dollar</string>
+		<key>callingCode</key>
+		<string>+1</string>
+		<key>language</key>
+		<string>English</string>
+		<key>description</key>
+		<string>A federation of 50 states between the Atlantic and the Pacific.</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Afghanistan</string>
+		<key>image</key>
+		<string>afganistan</string>
+		<key>capital</key>
+		<string>Kabul</string>
+		<key>currency</key>
+		<string>afghani</string>
+		<key>callingCode</key>
+		<string>+93</string>
+		<key>language</key>
+		<string>Pashto and Dari</string>
+		<key>description</key>
+		<string>A landlocked, mountainous country where Central and South Asia meet.</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Andorra</string>
+		<key>image</key>
+		<string>andorra</string>
+		<key>capital</key>
+		<string>Andorra la Vella</string>
+		<key>currency</key>
+		<string>euro</string>
+		<key>callingCode</key>
+		<string>+376</string>
+		<key>language</key>
+		<string>Catalan</string>
+		<key>description</key>
+		<string>A small state in the Pyrenees between France and Spain.</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Albania</string>
+		<key>image</key>
+		<string>arnavutluk</string>
+		<key>capital</key>
+		<string>Tirana</string>
+		<key>currency</key>
+		<string>lek</string>
+		<key>callingCode</key>
+		<string>+355</string>
+		<key>language</key>
+		<string>Albanian</string>
+		<key>description</key>
+		<string>Lies on the Adriatic and Ionian coasts of the Balkans.</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Austria</string>
+		<key>image</key>
+		<string>avusturya</string>
+		<key>capital</key>
+		<string>Vienna</string>
+		<key>currency</key>
+		<string>euro</string>
+		<key>callingCode</key>
+		<string>+43</string>
+		<key>language</key>
+		<string>German</string>
+		<key>description</key>
+		<string>A landlocked country, much of it in the Alps.</string>
+	</dict>
+	<dict>
+		<key>name</key>
+		<string>Azerbaijan</string>
+		<key>image</key>
+		<string>azerbaycan</string>
+		<key>capital</key>
+		<string>Baku</string>
+		<key>currency</key>
+		<string>manat</string>
+		<key>callingCode</key>
+		<string>+994</string>
+		<key>language</key>
+		<string>Azerbaijani</string>
+		<key>description</key>
+		<string>Lies on the Caspian Sea, at the eastern end of the Caucasus.</string>
+	</dict>
 </array>
 </plist>
