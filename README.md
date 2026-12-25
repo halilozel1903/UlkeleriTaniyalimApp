@@ -4,7 +4,9 @@
 
 "Let's get to know the countries": a grid of flags that opens a page with the capital, language, currency and calling code of each country. Written in Swift with UIKit.
 
-<!-- shots -->
+| Countries | A country |
+| :---: | :---: |
+| <img src="docs/screenshots/countries.png" width="220" alt="Countries"> | <img src="docs/screenshots/country.png" width="220" alt="A country"> |
 
 ## How it works
 
